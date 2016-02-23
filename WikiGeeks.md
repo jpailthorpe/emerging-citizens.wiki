@@ -6,12 +6,12 @@ This game tests a broad cross section of knowledge, especially knowing how diffe
 
 ## Game Development Progress
 
-# 2/23/16
+**2/23/16**
 Designed first prototype of the game and outlined rules of play and materials.
 
 ## Setup and Materials ("Paper" Prototype)
 
-# Materials:
+**Materials:**
 
 * 1 Laptop or other device per player
 * At least 2 players
@@ -55,11 +55,11 @@ Online Privacy Rights
 * Terms of Service
 * Edward Snowden
 
-# Setup
+**Setup**
 
 All players have a laptop, and navigate to Wikipedia.org. The Game Master has a deck of topic cards, shuffled.
 
-# Play
+**Play**
 
 To start the round, a random card is drawn, and the topic is announced (e.g. Civic History). All players individually navigate to any page on Wikipedia they want. This page becomes their Start Page for the round. They should choose their Start Page based on its likelihood to have good connections to other pages in the sphere of the topic.
 
