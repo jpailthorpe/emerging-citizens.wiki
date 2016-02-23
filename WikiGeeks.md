@@ -24,31 +24,37 @@ U.S Race Relations and Activism
 * Lynching
 * Dylann Roof
 * Rosa Parks
+
 Current U.S. Politics
 * Democratic Socialism
 * Demagogue
 * Islamic State of Iraq and the Levant
 * National Rifle Association
+
 Civic History
 * Frederick Douglass
 * Mahatma Ghandi
 * The Berlin Wall
 * [Chinese] Cultural Revolution
+
 Climate Change
 * Carbon Tax
 * Greenhouse Effect
 * Koch Family Foundations
 * Drought
+
 Gender and Orientation
 * Harvey Milk
 * Bechdel Test
 * Glass Ceiling
 * Male Gaze
+
 World Religion
 * Sharia Law
 * Iraqi Kurdistan
 * The Torah
 * Reincarnation
+
 Online Privacy Rights
 * Encryption
 * The 4th Amendment to the United States Constitution
